@@ -68,6 +68,10 @@
 
 <div align="center">
 
+<a href="https://t.me/slipuzz"><img src="https://img.shields.io/badge/Telegram-@slipuzz-0d1117?style=for-the-badge&labelColor=1f3a5f&color=88c0d0&logo=telegram&logoColor=a3d5ff" alt="Telegram @slipuzz" /></a>
+
+<br />
+
 <a href="https://t.me/slipuzz">t.me/slipuzz</a>
 
 </div>

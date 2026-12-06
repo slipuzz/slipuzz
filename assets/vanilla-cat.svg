@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="270" viewBox="0 0 240 270"
+     role="img" aria-label="Милый белый котик с голубыми глазами в стиле Vanilla из Nekopara">
+  <style>
+    .cat {
+      animation: bounce 1.8s ease-in-out infinite;
+      transform-origin: 50% 100%;
+      transform-box: fill-box;
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(-10px); }
+    }
+
+    .eye {
+      animation: blink 4.2s ease-in-out infinite;
+      transform-origin: 50% 50%;
+      transform-box: fill-box;
+    }
+    @keyframes blink {
+      0%, 46%, 54%, 100% { transform: scaleY(1); }
+      50%                { transform: scaleY(0.08); }
+    }
+
+    .tail {
+      animation: wag 1.4s ease-in-out infinite;
+      transform-origin: 178px 150px;
+      transform-box: fill-box;
+    }
+    @keyframes wag {
+      0%, 100% { transform: rotate(-9deg); }
+      50%      { transform: rotate(15deg); }
+    }
+
+    .ear-left {
+      animation: earL 3.6s ease-in-out infinite;
+      transform-origin: 78px 70px;
+      transform-box: fill-box;
+    }
+    .ear-right {
+      animation: earR 3.6s ease-in-out infinite;
+      transform-origin: 162px 70px;
+      transform-box: fill-box;
+    }
+    @keyframes earL { 0%,100%{ transform: rotate(0); } 50%{ transform: rotate(-4deg); } }
+    @keyframes earR { 0%,100%{ transform: rotate(0); } 50%{ transform: rotate(4deg); } }
+  </style>
+
+  <defs>
+    <radialGradient id="cheek" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#dff1ff"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- лёгкая тень (не двигается вместе с котиком) -->
+  <ellipse cx="120" cy="244" rx="54" ry="9" fill="#7ec8e3" opacity="0.22"/>
+
+  <g class="cat">
+    <!-- хвост -->
+    <path class="tail"
+          d="M178 150 C 212 150, 220 108, 196 94 C 182 86, 169 96, 176 110 C 181 119, 192 114, 189 103"
+          stroke="#ffffff" stroke-width="14" fill="none" stroke-linecap="round"/>
+
+    <!-- тело -->
+    <ellipse cx="120" cy="162" rx="62" ry="52" fill="#ffffff"/>
+    <!-- лапки -->
+    <ellipse cx="86"  cy="204" rx="17" ry="12" fill="#ffffff"/>
+    <ellipse cx="154" cy="204" rx="17" ry="12" fill="#ffffff"/>
+
+    <!-- голова -->
+    <circle cx="120" cy="104" r="56" fill="#ffffff"/>
+
+    <!-- уши -->
+    <g class="ear-left">
+      <path d="M78 72 L66 30 L104 56 Z" fill="#ffffff"/>
+      <path d="M80 64 L72 43 L93 58 Z" fill="#cfe9ff"/>
+    </g>
+    <g class="ear-right">
+      <path d="M162 72 L174 30 L136 56 Z" fill="#ffffff"/>
+      <path d="M160 64 L167 43 L147 58 Z" fill="#cfe9ff"/>
+    </g>
+
+    <!-- щёки -->
+    <circle cx="76"  cy="122" r="13" fill="url(#cheek)"/>
+    <circle cx="164" cy="122" r="13" fill="url(#cheek)"/>
+
+    <!-- глаза (голубые) -->
+    <g class="eye">
+      <ellipse cx="99" cy="104" rx="10.5" ry="13.5" fill="#5aa9e6"/>
+      <ellipse cx="99" cy="106" rx="10.5" ry="11"   fill="#3a8fd4"/>
+      <circle  cx="95" cy="98"  r="3.4" fill="#ffffff"/>
+      <circle  cx="103" cy="110" r="1.6" fill="#ffffff"/>
+    </g>
+    <g class="eye">
+      <ellipse cx="141" cy="104" rx="10.5" ry="13.5" fill="#5aa9e6"/>
+      <ellipse cx="141" cy="106" rx="10.5" ry="11"   fill="#3a8fd4"/>
+      <circle  cx="137" cy="98"  r="3.4" fill="#ffffff"/>
+      <circle  cx="145" cy="110" r="1.6" fill="#ffffff"/>
+    </g>
+
+    <!-- нос -->
+    <path d="M120 116 L115 121 L125 121 Z" fill="#ffc7d4"/>
+    <!-- рот -->
+    <path d="M120 121 L120 124" stroke="#a3d5ff" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M120 124 Q116 128 112 126" stroke="#a3d5ff" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <path d="M120 124 Q124 128 128 126" stroke="#a3d5ff" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+
+    <!-- усы -->
+    <g stroke="#b8e0ff" stroke-width="1.3" stroke-linecap="round">
+      <path d="M58 118 L86 120"/>
+      <path d="M58 126 L86 124"/>
+      <path d="M182 118 L154 120"/>
+      <path d="M182 126 L154 124"/>
+    </g>
+  </g>
+</svg>

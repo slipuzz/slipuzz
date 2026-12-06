@@ -1,16 +1,32 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**slipuzz/slipuzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### `slipuzz` · desktop & network tools
 
-Here are some ideas to get you started:
+Делаю лёгкие десктопные утилиты для **Windows** и **Linux** без рекламы, телеметрии и лишней мишуры.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br />
+
+<img src="skillicons.dev/icons?i=py,cpp,cs,linux,windows,git" alt="Стек" />
+
+<br /><br />
+
+<img src="github-readme-stats.vercel.app/api?username=slipuzz&show_icons=true&theme=radical" alt="Статистика GitHub" />
+
+<br /><br />
+
+| Проект | Описание | Статус |
+| :--- | :--- | :---: |
+| [**Slipuzz Zapret**]https://github.com/slipuzz/slipuzz-zapret) | Графическая оболочка для `zapret` (`winws.exe`) с автоподбором стратегий, пингом, встроенным `tg-ws-proxy` и эффектом **Windows Acrylic** | Активен |
+| [**Slipuzz Info**](https://github.com/slipuzz/slipuzz-info) | Честный инспектор характеристик и здоровья железа ПК (CPU, GPU, RAM, SSD, батарея) в стиле *Aoi Edition* | В разработке |
+
+<br />
+
+<a href="t.me/slipuzz">
+  <img src="https://githubusercontent.com" alt="Котик на графике коммитов" />
+</a>
+
+<br />
+
+[**t.me/slipuzz**](t.me/slipuzz)
+
+</div>

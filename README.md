@@ -1,43 +1,44 @@
-<!-- ═══════════════════════════════════════════════════════════════════════
-     Slipuzz · профиль GitHub
-     Эстетика: Vanilla (Nekopara) — холодные бело-голубые и тёмные тона.
-     ═══════════════════════════════════════════════════════════════════════ -->
+<!-- Slipuzz profile. Vanilla (Nekopara): cold white-blue + dark accents. No emoji. No em dash. -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/slipuzz/slipuzz/main/assets/header.svg" alt="Slipuzz — десктопные утилиты, Windows и Linux" width="100%" />
+<img src="https://raw.githubusercontent.com/slipuzz/slipuzz/main/assets/header.svg" alt="Slipuzz - десктопные утилиты, Windows и Linux" width="100%" />
 
 </div>
 
 ---
 
-## 🐾 Обо мне
+## Обо мне
 
-- 🛠️ Делаю лёгкие **десктопные утилиты** для **Windows** и **Linux** — без рекламы, телеметрии и лишней мишуры.
-- 🌐 Интересуюсь **сетью**, **DPI** и обходом блокировок, диагностикой пакетов и низкоуровневым системным кодом.
-- 🧶 Оформление профиля — в эстетике **Vanilla** из аниме **Nekopara**: холодные **бело-голубые** и **тёмные** тона с мягкими акцентами.
-- 💬 Открыт к общению: **[@slipuzz в Telegram](https://t.me/slipuzz)**.
-
----
-
-## 🚀 Активный проект · Slipuzz Zapret
-
-> **[Slipuzz Zapret](https://github.com/slipuzz/slipuzz-zapret)** — локальный менеджер сетевых профилей на **WinDivert**:
-> диагностика маршрутизации пакетов и настройка параметров **TCP/UDP** для **Windows**.
-> GUI на **Python** + **customtkinter**, обход **DPI**, полностью локально, без телеметрии.
-
-**🔗 Репозиторий:** [github.com/slipuzz/slipuzz-zapret](https://github.com/slipuzz/slipuzz-zapret)
+- Делаю лёгкие **десктопные утилиты** для **Windows** и **Linux**. Без рекламы, телеметрии и лишнего.
+- Интересуюсь **сетью**, **DPI**, обходом блокировок, диагностикой пакетов и низкоуровневым кодом.
+- Оформление профиля сделано в эстетике **Vanilla** из **Nekopara**: холодные бело-голубые и тёмные тона.
+- Telegram: [@slipuzz](https://t.me/slipuzz).
 
 ---
 
-## 🔮 В разработке · Slipuzz Info
+## Активный проект · Slipuzz Zapret
 
-> **Slipuzz Info** — будущий «честный инспектор» ПК: характеристики и здоровье железа
-> (**CPU**, **GPU**, **RAM**, **SSD**, батарея) без рекламы и телеметрии. Пока в разработке 🐱
+**[Slipuzz Zapret](https://github.com/slipuzz/slipuzz-zapret)** - локальный менеджер сетевых профилей на **WinDivert**.
+Он умеет диагностику маршрутизации пакетов, настройку **TCP/UDP**, автоподбор стратегий `general*.bat`, пинг до YouTube / Cloudflare / Discord, встроенный `tg-ws-proxy`, редактор списков доменов.
+GUI на **Python** + **customtkinter**, движок `winws.exe`, Windows, полностью локально, без телеметрии.
+
+Репозиторий: [github.com/slipuzz/slipuzz-zapret](https://github.com/slipuzz/slipuzz-zapret)
 
 ---
 
-## 🧰 Стек
+## Slipuzz Info
+
+**[Slipuzz Info](https://github.com/slipuzz/slipuzz-info)** - сделан.
+Минималистичный нативный монитор железа и системы для **Windows 10/11**: **C#**, **WPF**, **.NET 8**.
+
+Показывает **CPU**, **GPU**, **RAM**, **SSD/NVMe**, материнскую плату, сеть, батарею, систему, загрузку, температуры, состояние дисков и памяти. Есть тёмная/светлая тема, акценты, **Mica / Acrylic** на Windows 11, **RU / EN**, один `.exe` `SlipuzzInfo.exe`. Нужен **.NET 8 Desktop Runtime**.
+
+Репозиторий: [github.com/slipuzz/slipuzz-info](https://github.com/slipuzz/slipuzz-info) · Скачать: [Releases](https://github.com/slipuzz/slipuzz-info/releases/latest)
+
+---
+
+## Стек
 
 <div align="center">
 
@@ -47,7 +48,7 @@
 
 ---
 
-## 📊 Статистика профиля slipuzz
+## Статистика профиля slipuzz
 
 <div align="center">
 
@@ -57,7 +58,7 @@
 
 ---
 
-<!-- Милый анимированный котик Vanilla (Nekopara): подпрыгивает, моргает, машет хвостом. Прозрачный фон. -->
+<!-- Анимированный котик Vanilla (Nekopara): подпрыгивает, моргает, машет хвостом. Прозрачный фон. -->
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/slipuzz/slipuzz/main/assets/vanilla-cat.svg" alt="Милый белый котик с голубыми глазами в стиле Vanilla из Nekopara" width="220" />

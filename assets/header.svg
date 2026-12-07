@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Slipuzz - десктопные утилиты, Windows и Linux">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Slipuzz - десктопные утилиты, Windows">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b0f14"/>
@@ -13,6 +13,6 @@
   <rect x="0" y="0" width="10" height="200" rx="5" fill="url(#accent)"/>
   <rect x="42" y="46" width="132" height="4" rx="2" fill="url(#accent)"/>
   <text x="42" y="112" font-family="Segoe UI, Ubuntu, Cantarell, sans-serif" font-size="56" font-weight="700" fill="#f5faff">Slipuzz</text>
-  <text x="44" y="152" font-family="Segoe UI, Ubuntu, Cantarell, sans-serif" font-size="20" fill="#88c0d0">десктопные утилиты · сеть · Windows &amp; Linux</text>
+  <text x="44" y="152" font-family="Segoe UI, Ubuntu, Cantarell, sans-serif" font-size="20" fill="#88c0d0">десктопные утилиты · сеть · Windows</text>
   <text x="1158" y="108" text-anchor="end" font-family="Segoe UI, Ubuntu, Cantarell, sans-serif" font-size="20" font-weight="600" fill="#a3d5ff">Vanilla · Nekopara</text>
 </svg>

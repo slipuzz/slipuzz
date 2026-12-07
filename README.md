@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/slipuzz/slipuzz/main/assets/header.svg" alt="Slipuzz - десктопные утилиты, Windows и Linux" width="100%" />
+<img src="https://raw.githubusercontent.com/slipuzz/slipuzz/main/assets/header.svg" alt="Slipuzz - десктопные утилиты, Windows" width="100%" />
 
 </div>
 
@@ -10,7 +10,7 @@
 
 ## Обо мне
 
-- Делаю лёгкие **десктопные утилиты** для **Windows** и **Linux**. Без рекламы, телеметрии и лишнего.
+- Делаю лёгкие **десктопные утилиты** для **Windows**. Без рекламы, телеметрии и лишнего.
 - Интересуюсь **сетью**, **DPI**, обходом блокировок, диагностикой пакетов и низкоуровневым кодом.
 - Оформление профиля сделано в эстетике **Vanilla** из **Nekopara**: холодные бело-голубые и тёмные тона.
 - Telegram: [@slipuzz](https://t.me/slipuzz).
@@ -42,7 +42,7 @@ GUI на **Python** + **customtkinter**, движок `winws.exe`, Windows, по
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,cs,linux,windows,git&theme=dark" alt="Python, C++, C#, Linux, Windows, Git" />
+<img src="https://skillicons.dev/icons?i=python,cpp,cs,windows,git&theme=dark" alt="Python, C++, C#, Windows, Git" />
 
 </div>
 
